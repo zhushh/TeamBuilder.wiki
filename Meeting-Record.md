@@ -1,4 +1,4 @@
-# Meeting Record 01
+# 01
 
 Topic: The basic framework of app and define everyone's responsibility
 
