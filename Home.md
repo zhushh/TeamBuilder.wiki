@@ -1,45 +1,38 @@
-Meeting Record_01
-
----------------------------MeetingRecord_01-------------------------------------------
+# Meeting Record 01
 
 Topic: The basic framework of app and define everyone's responsibility
 
-Date: 24/5/2016
-
-Time: 21:00
+Date: 2016-05-25 21:00
 
 Recorder: Zekun Ma
 
 Location: Xinhuo
 
-Present: Shuhuang Zhu;
-         Xiaobin Zhou;
-         Jiawei Wang;;
-         Yuan Lai;
-         Qiaorong Zhu;
-         Zekun Ma;
+Present(whole): 
 
--------------------------------------------------------------------------------------
-Meeting Schedule:
+- Shuhuang Zhu
+- Xiaobin Zhou
+- Jiawei Wang
+- Yuan Lai
+- Qiaorong Zhu
+- Zekun Ma
 
-1.discuss the main functions of app and make sure its basic framework and workflow
+## Schedule
 
-2.clearly define responsibility of everybody
+1. Discuss the main functions of app and nail down its basic framework and workflow.
+2. Clearly define responsibility of everybody.
+3. Decide the next meeting date, **2016-05-29**.
 
-3.decide the next meeting date--29/05/2016
+## Conclusion and Issues
 
-Meeting conclusion,issues
-responsibility: 
+### responsibility
 
-Shuhuang Zhu; Yuan Lai for the front-end coding
+- Shuhuang Zhu and Yuan Lai    : **front-end coding**
+- Jiawei Wang and Xiaobin Zhou : **the back-end coding**
+- Jiawei Wang                  : **the UML model**
+- Zekun  Ma                    : **the document editing**
 
-Jiawei Wang; Xiaobin Zhou for the back-end coding
-
-Jiawei Wang for the UML model
-
-Zekun Ma for the document editing
-***
-
+--- 
 
 
 
