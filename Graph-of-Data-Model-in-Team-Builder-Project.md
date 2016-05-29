@@ -1,1 +1,1 @@
-![data-model](/doc/img/TeamBuilder.png)
+![data-model](/resources/images/DataModel.png)
