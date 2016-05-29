@@ -1,5 +1,7 @@
 Meeting Record_01
+
 ---------------------------MeetingRecord_01-------------------------------------------
+
 Topic: The basic framework of app and define everyone's responsibility
 
 Date: 24/5/2016
