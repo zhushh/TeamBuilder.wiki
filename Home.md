@@ -24,12 +24,11 @@ I plan to add some extra parameters to `get` method to filter unwanted instances
 
 Take User list as example.
 
-- `count`: The number of model instances
+- `count`: The number of model instances returned.
 - `next`: The url of next page.
 - `previous`': The url of previous page.
 - `results`: A list of model instances.
 
-Currently, I set the page option off. Therefor, `next` and `previous` should stay `null` always.
 
 ```json
 {
