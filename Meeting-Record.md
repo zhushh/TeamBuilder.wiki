@@ -34,5 +34,45 @@ Present(whole):
 
 --- 
 
+# 02
+
+Topic: Feedback on submission problems in the github and tasks' distribution
+
+Date: 2016-06-01 19:00
+
+Recorder: Zekun Ma
+
+Location: Xinhuo
+
+Present(whole): 
+
+- Shuhuang Zhu
+- Xiaobin Zhou
+- Jiawei Wang
+- Yuan Lai
+- Qiaorong Zhu
+- Zekun Ma
+
+## Schedule
+
+1. Talk about the existing problems of submission in the github.
+2. Refresh the main Web pages and their relationship.
+3. Distribute small tasks in the short term.
+
+## Conclusion and Issues
+
+###Issues
+The submission of code and other jobs in the github is not standardized.
+Maybe its specification is needed.
+
+### responsibility
+
+- Shuhuang Zhu            : **Design the prototype of Web pages**
+- Jiawei Wang             : **Design Web interactivity**
+- Xiaobin Zhou            : **submission specification editing**
+- Qiaorong Zhu            : **Software requrements specification editing**
+- Zekun  Ma               : **the document editing**
+
+--- 
 
 
