@@ -22,17 +22,17 @@
 * Method: get
 
 6) 项目信息
-*URL： /project/:projectId
-*Method: get
+* URL： /project/:projectId
+* Method: get
 
 7) 项目队伍创建
-*URL: /project/createTeam/:projectId
-*Method: get
+* URL: /project/createTeam/:projectId
+* Method: get
 
 8) 项目创建:
 *URL: /project/create
 *Method: get
 
 8) 项目编辑（第三方权限）
-*URL: /project/edit/:projectId
-*Method: get
+* URL: /project/edit/:projectId
+* Method: get
