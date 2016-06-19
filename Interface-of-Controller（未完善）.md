@@ -30,8 +30,8 @@
 * Method: get
 
 8) 项目创建:
-*URL: /project/create
-*Method: get
+* URL: /project/create
+* Method: get
 
 8) 项目编辑（第三方权限）
 * URL: /project/edit/:projectId
