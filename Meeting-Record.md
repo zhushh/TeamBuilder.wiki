@@ -70,9 +70,43 @@ Maybe its specification is needed.
 - Shuhuang Zhu            : **Design the prototype of Web pages**
 - Jiawei Wang             : **Design Web interactivity**
 - Xiaobin Zhou            : **submission specification editing**
-- Qiaorong Zhu            : **Software requrements specification editing**
+- Qiaorong Zhu            : **Software requirements specification editing**
 - Zekun  Ma               : **the document editing**
 
 --- 
 
+# 03
 
+Topic: Discussion the next work and everyone's reponsibilities
+
+Date: 2016-06-019 21:00
+
+Recorder: Zekun Ma
+
+Location: Xinhuo
+
+Present(whole): 
+
+- Shuhuang Zhu
+- Xiaobin Zhou
+- Jiawei Wang
+- Yuan Lai
+- Qiaorong Zhu
+- Zekun Ma
+
+## Schedule
+
+1. Make sure of routing interface for the interaction between the front-end and back-end.
+2. Assign task for everyone.
+
+## Conclusion and Issues
+
+### responsibility
+
+- Shuhuang Zhu        : **front-end coding for 'Home page', 'Login page', 'Register page'**
+- Yuan Lai            : **front-end coding for 'Personal page', 'Team_building page', 'Team_signup page'**
+- Qiaorong Zhu        : **front-end coding for 'Project_details page', 'Project_editing page', 'third-party page'**
+- Jiawei Wang         : **Interaction between front-end and back-end**
+- Zekun  Ma           : **Software requirements specification editing**
+
+--- 
