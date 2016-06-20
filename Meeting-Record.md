@@ -79,7 +79,7 @@ Maybe its specification is needed.
 
 Topic: Discussion the next work and everyone's reponsibilities
 
-Date: 2016-06-019 21:00
+Date: 2016-06-19 21:00
 
 Recorder: Zekun Ma
 
