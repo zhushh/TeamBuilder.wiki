@@ -1,43 +1,120 @@
 # 1.获取页面:
 
-1）主页
+## 主页
 * URL: /
 * Method: get
 * 需要的数据接口：
 [登录](#regist)
 
-2) 注册
+## 注册
 * URL: /register
 * Method: get
 
-3) 登录
+## 登录
 * URL: /login
 * Method: get
 
-4）个人中心
+## 个人中心
 * URL: /user/:userId
 * Method: get
 
-5) 队伍信息
+## 队伍信息
 * URL: /team/:teamId
 * Method: get
 
-6) 项目信息
+## 项目信息
 * URL： /project/:projectId
 * Method: get
 
-7) 项目队伍创建
+## 项目队伍创建
 * URL: /project/createTeam/:projectId
 * Method: get
 
-8) 项目创建:
+## 项目创建:
 * URL: /project/create
 * Method: get
 
-8) 项目编辑（第三方权限）
+## 项目编辑（第三方权限）
 * URL: /project/edit/:projectId
 * Method: get
 
 # 2.数据操作
 
-<p id="regist">注册</p>
+## regist
+* 用户注册接口
+* URL: /regist
+* Method: post
+* **需要User模型的注册接口**
+
+## login
+* 用户登录接口
+* URL: /login
+* Method: post
+* **需要User模型的登录接口**
+
+## getUser
+* 获取某用户基本信息(根据session中的id字段)
+* URL: /api/users/:id
+* Method: get
+* **需要User模型的getById接口**
+
+## getUserProfile
+* 获取某用户详细信息(根据User中的profile字段的URL)
+* URL: /api/profiles/:id
+* Method: get
+* **需要Profile模型的getById接口**
+
+## getUserComment
+* 获取对用户的评价(根据Profile中的字段的URL)
+* URL: /api/comments/:id
+* Method: get
+* **需要Comment模型的getById接口**
+
+## getTeam
+* 获取某队伍信息(通过id)
+* URL: /api/teams/:id
+* Method: get
+* **需要Team模型的getById接口**
+
+## joinTeamApply
+* 申请加入某队伍（通过id)
+* URL: /api/teams/joinapply/:id
+* Method: post
+* **需要Team模型的添加入队申请的接口**
+
+## joinTeamAccept
+* 接受某用户的加入队伍申请(通过id,队长限定)
+* URL: /api/teams/joinaccept/:id
+* Method: post
+* **需要Team模型的添加成员接口**
+
+## createTeam
+* 为项目创建新队伍(前端在表单数据自行绑定对应项目)
+* URL: /api/teams/create
+* Method: post
+* **需要Team模型的create接口（创建的队伍在项目未报名状态)**
+
+## teamRegist
+* 队伍提交项目报名申请
+* URL: /api/teams/applyProject/:id
+* Method: post
+* **需要Team模型查找对应的project，并在Project模型中添加该队伍的报名申请**
+
+## acceptTeam
+* 接受队伍的报名申请（项目第三方权限）
+* URL: /api/projects/acceptApply/:teamId
+* Method: get
+* **需要Project模型根据teamId在申请列表查找出对应的申请，然后在对应的Team模型状态变更为已报名**
+
+## getProject
+* 获取某项目信息(通过id)
+* URL: /api/projects/:id
+* Method: get
+* **需要Project模型的getById接口实现**
+
+## createProject
+* 创建新项目（第三方权限）
+* URL: /api/projects/create
+* Method: post
+* **需要Project模型的create接口实现**
+
