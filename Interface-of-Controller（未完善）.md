@@ -3,40 +3,63 @@
 ## 主页
 * URL: /
 * Method: get
-* 需要的数据接口：
-[登录](#regist)
+* 需要的数据接口
+    * [获取项目列表](#getProjects)
 
 ## 注册
 * URL: /register
 * Method: get
+* 需要的数据接口
+     * [注册](#regist)
 
 ## 登录
 * URL: /login
 * Method: get
+* 需要的数据接口
+     * [登录](#login)
 
 ## 个人中心
 * URL: /user/:userId
 * Method: get
+* 需要的数据接口
+    * [获取用户](#getUser)
+    * [获取用户详细信息](#getProfile)
+    * [获取用户评价](#getUserComment)
 
 ## 队伍信息
 * URL: /team/:teamId
 * Method: get
+* 需要的数据接口
+    * [获取队伍信息](#getTeam)
+    * [加入队伍](#joinTeamApply)
+    * [队伍项目报名(队长权限)](teamRegist)
+    * [接受入队申请(队长权限)](joinTeamAccept)
 
 ## 项目信息
 * URL： /project/:projectId
 * Method: get
+* 需要的数据接口
+    * [获取项目信息](#getProject)
+
 
 ## 项目队伍创建
 * URL: /project/createTeam/:projectId
 * Method: get
+* 需要的数据接口
+    * [创建队伍](#createTeam)
 
-## 项目创建:
+## 项目创建(第三方权限)
 * URL: /project/create
 * Method: get
+* 需要的数据接口
+    * [创建项目](#createProject)
 
-## 项目编辑（第三方权限）
-* URL: /project/edit/:projectId
+## 项目管理(第三方权限)
+* URL /project/manage/:id
 * Method: get
+* 需要的数据接口
+    * [获取项目信息](#getProject)
+    * [接受报名申请](#acceptTeam)
 
 # 2.数据操作
 
@@ -58,7 +81,7 @@
 * Method: get
 * **需要User模型的getById接口**
 
-## getUserProfile
+## getProfile
 * 获取某用户详细信息(根据User中的profile字段的URL)
 * URL: /api/profiles/:id
 * Method: get
@@ -111,6 +134,12 @@
 * URL: /api/projects/:id
 * Method: get
 * **需要Project模型的getById接口实现**
+
+## getProjects
+* 获取所有项目信息列表
+* URL: /api/projects
+* Method: get
+* **需要Project模型的getAll接口实现**
 
 ## createProject
 * 创建新项目（第三方权限）
