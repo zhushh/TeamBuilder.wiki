@@ -4,7 +4,7 @@
 * URL: /
 * Method: get
 * 需要的数据接口
-    * [获取项目列表](#getProjects)
+    * [获取项目列表](#getprojects)
 
 ## 注册
 * URL: /register
@@ -22,44 +22,44 @@
 * URL: /user/:userId
 * Method: get
 * 需要的数据接口
-    * [获取用户](#getUser)
-    * [获取用户详细信息](#getProfile)
-    * [获取用户评价](#getUserComment)
+    * [获取用户](#getuser)
+    * [获取用户详细信息](#getprofile)
+    * [获取用户评价](#getusercomment)
 
 ## 队伍信息
 * URL: /team/:teamId
 * Method: get
 * 需要的数据接口
-    * [获取队伍信息](#getTeam)
-    * [加入队伍](#joinTeamApply)
-    * [队伍项目报名(队长权限)](teamRegist)
-    * [接受入队申请(队长权限)](joinTeamAccept)
+    * [获取队伍信息](#getteam)
+    * [加入队伍](#jointeamapply)
+    * [队伍项目报名(队长权限)](#teamregist)
+    * [接受入队申请(队长权限)](#jointeamaccept)
 
 ## 项目信息
 * URL： /project/:projectId
 * Method: get
 * 需要的数据接口
-    * [获取项目信息](#getProject)
+    * [获取项目信息](#getoneproject)
 
 
 ## 项目队伍创建
 * URL: /project/createTeam/:projectId
 * Method: get
 * 需要的数据接口
-    * [创建队伍](#createTeam)
+    * [创建队伍](#createteam)
 
 ## 项目创建(第三方权限)
 * URL: /project/create
 * Method: get
 * 需要的数据接口
-    * [创建项目](#createProject)
+    * [创建项目](#createproject)
 
 ## 项目管理(第三方权限)
 * URL /project/manage/:id
 * Method: get
 * 需要的数据接口
-    * [获取项目信息](#getProject)
-    * [接受报名申请](#acceptTeam)
+    * [获取项目信息](#getoneproject)
+    * [接受报名申请](#acceptteam)
 
 # 2.数据操作
 
@@ -129,7 +129,7 @@
 * Method: get
 * **需要Project模型根据teamId在申请列表查找出对应的申请，然后在对应的Team模型状态变更为已报名**
 
-## getProject
+## getOneProject
 * 获取某项目信息(通过id)
 * URL: /api/projects/:id
 * Method: get
