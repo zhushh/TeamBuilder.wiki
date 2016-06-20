@@ -3,6 +3,8 @@
 1）主页
 * URL: /
 * Method: get
+* 需要的数据接口：
+[登录](#regist)
 
 2) 注册
 * URL: /register
@@ -15,7 +17,6 @@
 4）个人中心
 * URL: /user/:userId
 * Method: get
-
 
 5) 队伍信息
 * URL: /team/:teamId
@@ -36,3 +37,7 @@
 8) 项目编辑（第三方权限）
 * URL: /project/edit/:projectId
 * Method: get
+
+# 2.数据操作
+
+1） 注册(id:regist)
