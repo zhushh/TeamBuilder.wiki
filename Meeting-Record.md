@@ -104,7 +104,7 @@ Present(whole):
 ### responsibility
 
 - Shuhuang Zhu        : **front-end coding for 'Home page', 'Login page', 'Register page'**
-- Yuan Lai            : **front-end coding for 'Personal page', 'Team_building page', 'Team_signup page'**
+- Yuan Lai            : **front-end coding for 'Personal page', 'Team_building page', 'Team_details page'**
 - Qiaorong Zhu        : **front-end coding for 'Project_details page', 'Project_editing page', 'third-party page'**
 - Jiawei Wang         : **Interaction between front-end and back-end**
 - Zekun  Ma           : **Software requirements specification editing**
