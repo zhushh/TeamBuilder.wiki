@@ -1,6 +1,14 @@
 # API v1.0
 
-This is the api demonstration of team builder's model.
+This is the api demonstration of team builder's model. 
+
+Swagger is used as api docs.
+
+```
+localhost:8000/docs
+```
+
+![Swagger Docs]( https://github.com/zhushh/TeamBuilder/blob/dev/doc/img/swagger_docs.png)
 
 ## Permission
 
