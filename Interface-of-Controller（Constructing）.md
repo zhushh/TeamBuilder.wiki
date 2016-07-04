@@ -33,7 +33,7 @@
 * 页面: /accounts/profile.html
 
 ## 队伍信息
-* URL: /team/:teamId
+* URL: /team/:id
 * Method: get
 * 需要的数据接口
     * [获取队伍信息](#getteam)
@@ -44,7 +44,7 @@
 * 页面: /team/team_detail.html
 
 ## 项目信息
-* URL： /project/:projectId
+* URL： /project/:id
 * Method: get
 * 需要的数据接口
     * [获取项目信息](#getoneproject)
@@ -52,7 +52,7 @@
 
 
 ## 项目队伍创建
-* URL: /project/createTeam/:projectId
+* URL: /project/createTeam/:id
 * Method: get
 * 需要的数据接口
     * [创建队伍](#createteam)
@@ -81,14 +81,14 @@
 
 ## regist
 * 用户注册接口
-* URL: /api/users
+* URL: /register
 * Method: post
 * **需要User模型的注册接口**
 
 ## login
 * 用户登录接口
 * URL: /login
-* Method: 
+* Method: get
 * **需要User模型的登录接口**
 
 ## getUser
@@ -107,6 +107,12 @@
 * 对用户进行评价
 * URL: /api/comments
 * Method: post
+* postdata:
+```
+{
+  content: String
+}
+```
 
 ## getUserComment
 * 获取对用户的评价(根据Profile中的字段的URL)
@@ -125,12 +131,25 @@
 * URL: /api/teams/:id/joinApply
 * Method: post
 * **需要Team模型的添加入队申请的接口**
+* postdata:
+```
+{
+content: String
+}
+```
 
 ## joinTeamAccept
 * 接受某用户的加入队伍申请(通过id,队长限定)
 * URL: /api/teams/:id/joinAccept
 * Method: post
 * **需要Team模型的添加成员接口**
+* postdata:
+```
+{
+userId: id,
+content: String
+}
+```
 
 ## createTeam
 * 为项目创建新队伍(前端在表单数据自行绑定对应项目)
@@ -140,13 +159,20 @@
 
 ## teamRegist
 * 队伍提交项目报名申请
-* URL: /api/teams/:id/applyProject
+* URL: /api/teams/:id/applyProject?
 * Method: post
 * **需要Team模型查找对应的project，并在Project模型中添加该队伍的报名申请**
+* postdata:
+```
+{
+projectId: id,
+content: String
+}
+```
 
 ## acceptTeam
 * 接受队伍的报名申请（项目第三方权限）
-* URL: /api/projects/:teamId/acceptApplication
+* URL: /api/projects/:id/acceptApplication?teamId=XXX
 * Method: get
 * **需要Project模型根据teamId在申请列表查找出对应的申请，然后在对应的Team模型状态变更为已报名**
 
