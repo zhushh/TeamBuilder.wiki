@@ -11,6 +11,7 @@ pip3 install -r requirements.txt
 安装需要的包
 
 3.根据/mysite/mysite/settings.py中的DATABASE变量的设置创建postgresql的数据库，设置相应的账号、密码、端口，具体谷歌看看吧。。。。。
+
 4.在mysite文件夹位置输入以下命令，会在对应的数据库中建表:
 ```
 python manage.py migrate auth
