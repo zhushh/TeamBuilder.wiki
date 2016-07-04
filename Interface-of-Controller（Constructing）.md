@@ -1,22 +1,27 @@
 # 1.获取页面:
 
+页面资源在"templates"文件夹
+
 ## 主页
 * URL: /
 * Method: get
 * 需要的数据接口
     * [获取项目列表](#getprojects)
+* 页面：/layout/base.html
 
 ## 注册
 * URL: /register
 * Method: get
 * 需要的数据接口
      * [注册](#regist)
+* 页面： /accounts/register.html
 
 ## 登录
 * URL: /login
 * Method: get
 * 需要的数据接口
      * [登录](#login)
+* 页面：/accounts/login.html
 
 ## 个人中心
 * URL: /user/:id
@@ -25,6 +30,7 @@
     * [获取用户](#getuser)
     * [获取用户详细信息](#getprofile)
     * [获取用户评价](#getusercomment)
+* 页面: /accounts/profile.html
 
 ## 队伍信息
 * URL: /team/:teamId
@@ -35,12 +41,14 @@
     * [队伍项目报名(队长权限)](#teamregist)
     * [接受入队申请(队长权限)](#jointeamaccept)
     * [评论队员（队员权限)](#createcomment)
+* 页面: /team/team_detail.html
 
 ## 项目信息
 * URL： /project/:projectId
 * Method: get
 * 需要的数据接口
     * [获取项目信息](#getoneproject)
+* 页面: /project/project_detail.html
 
 
 ## 项目队伍创建
@@ -48,12 +56,14 @@
 * Method: get
 * 需要的数据接口
     * [创建队伍](#createteam)
+* 页面: /team/create_team.html
 
 ## 项目创建(第三方权限)
 * URL: /project/create
 * Method: get
 * 需要的数据接口
     * [创建项目](#createproject)
+* 页面: /team/create_project.html
 
 ## 项目管理(第三方权限)
 * URL /project/manage/:id
@@ -61,6 +71,7 @@
 * 需要的数据接口
     * [获取项目信息](#getoneproject)
     * [接受报名申请](#acceptteam)
+* 页面: /project/manage_project.html
 
 # 2.数据操作
 
