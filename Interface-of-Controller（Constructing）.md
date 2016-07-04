@@ -19,7 +19,7 @@
      * [登录](#login)
 
 ## 个人中心
-* URL: /user/:userId
+* URL: /user/:id
 * Method: get
 * 需要的数据接口
     * [获取用户](#getuser)
@@ -34,6 +34,7 @@
     * [加入队伍](#jointeamapply)
     * [队伍项目报名(队长权限)](#teamregist)
     * [接受入队申请(队长权限)](#jointeamaccept)
+    * [评论队员（队员权限)](#createcomment)
 
 ## 项目信息
 * URL： /project/:projectId
@@ -63,16 +64,20 @@
 
 # 2.数据操作
 
+数据操作的API遵循RESTful规范，具体介绍见(http://www.ruanyifeng.com/blog/2014/05/restful_api.html)
+
+详细的请求数据格式在运行项目后进入'/docs'查看
+
 ## regist
 * 用户注册接口
-* URL: /regist
+* URL: /api/users
 * Method: post
 * **需要User模型的注册接口**
 
 ## login
 * 用户登录接口
 * URL: /login
-* Method: post
+* Method: 
 * **需要User模型的登录接口**
 
 ## getUser
@@ -86,6 +91,11 @@
 * URL: /api/profiles/:id
 * Method: get
 * **需要Profile模型的getById接口**
+
+## createComment
+* 对用户进行评价
+* URL: /api/comments
+* Method: post
 
 ## getUserComment
 * 获取对用户的评价(根据Profile中的字段的URL)
@@ -101,31 +111,31 @@
 
 ## joinTeamApply
 * 申请加入某队伍（通过id)
-* URL: /api/teams/joinapply/:id
+* URL: /api/teams/:id/joinApply
 * Method: post
 * **需要Team模型的添加入队申请的接口**
 
 ## joinTeamAccept
 * 接受某用户的加入队伍申请(通过id,队长限定)
-* URL: /api/teams/joinaccept/:id
+* URL: /api/teams/:id/joinAccept
 * Method: post
 * **需要Team模型的添加成员接口**
 
 ## createTeam
 * 为项目创建新队伍(前端在表单数据自行绑定对应项目)
-* URL: /api/teams/create
+* URL: /api/teams/
 * Method: post
 * **需要Team模型的create接口（创建的队伍在项目未报名状态)**
 
 ## teamRegist
 * 队伍提交项目报名申请
-* URL: /api/teams/applyProject/:id
+* URL: /api/teams/:id/applyProject
 * Method: post
 * **需要Team模型查找对应的project，并在Project模型中添加该队伍的报名申请**
 
 ## acceptTeam
 * 接受队伍的报名申请（项目第三方权限）
-* URL: /api/projects/acceptApply/:teamId
+* URL: /api/projects/:teamId/acceptApplication
 * Method: get
 * **需要Project模型根据teamId在申请列表查找出对应的申请，然后在对应的Team模型状态变更为已报名**
 
@@ -143,7 +153,7 @@
 
 ## createProject
 * 创建新项目（第三方权限）
-* URL: /api/projects/create
+* URL: /api/projects/
 * Method: post
 * **需要Project模型的create接口实现**
 
