@@ -6,4 +6,4 @@
 * Team
     * [Record of Meeting](https://github.com/zhushh/TeamBuilder/wiki/Meeting-Record)
 * Hint about the project
-    * [running totorial](https://github.com/zhushh/TeamBuilder/wiki/Start-the-project)
+    * [running tutorial](https://github.com/zhushh/TeamBuilder/wiki/Start-the-project)
