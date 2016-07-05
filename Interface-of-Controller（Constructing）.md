@@ -152,9 +152,10 @@
 
 ## acceptTeam
 * 接受队伍的报名（项目第三方权限）
-* URL: /api/teams/:id/accept_register?teamId=XXX
+* URL: /api/teams/:id/accept_register
 * Method: post, patch
 * **需要判断请求用户是否为该Team参加的项目的发起人（第三方），然后在对应的Team模型状态变更为已报名**
+* postdata: 无(用户通过session获取)
 
 ## getOneProject
 * 获取某项目信息(通过id)
