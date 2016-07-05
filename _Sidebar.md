@@ -1,0 +1,9 @@
+# Menu
+[Home](https://github.com/zhushh/TeamBuilder/wiki)
+* Design
+    * [Diagram](https://github.com/zhushh/TeamBuilder/wiki/Diagram)
+    * [Interface](https://github.com/zhushh/TeamBuilder/wiki/Interface-of-Controller%EF%BC%88Constructing%EF%BC%89)
+* Team
+    * [Record of Meeting](https://github.com/zhushh/TeamBuilder/wiki/Meeting-Record)
+* Hint about the project
+    * [running totorial](https://github.com/zhushh/TeamBuilder/wiki/Start-the-project)
