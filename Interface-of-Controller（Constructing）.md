@@ -110,7 +110,7 @@
 * postdata:
 ```
 {
-  content: String
+    content: String
 }
 ```
 
@@ -140,7 +140,7 @@
 * postdata:
 ```
 {
-userId: id
+    userId: id
 }
 ```
 
@@ -158,7 +158,7 @@ userId: id
 * postdata:
 ```
 {
-projectId: id
+    projectId: id
 }
 ```
 
