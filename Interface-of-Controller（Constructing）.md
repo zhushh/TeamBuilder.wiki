@@ -128,26 +128,19 @@
 
 ## joinTeamApply
 * 申请加入某队伍（通过id)
-* URL: /api/teams/:id/joinApply
-* Method: post
+* URL: /api/teams/:id/join_apply
+* Method: put
 * **需要Team模型的添加入队申请的接口**
-* postdata:
-```
-{
-content: String
-}
-```
 
 ## joinTeamAccept
 * 接受某用户的加入队伍申请(通过id,队长限定)
-* URL: /api/teams/:id/joinAccept
+* URL: /api/teams/:id/join_accept
 * Method: post
 * **需要Team模型的添加成员接口**
 * postdata:
 ```
 {
-userId: id,
-content: String
+userId: id
 }
 ```
 
@@ -159,20 +152,19 @@ content: String
 
 ## teamRegist
 * 队伍提交项目报名申请
-* URL: /api/teams/:id/applyProject?
+* URL: /api/teams/:id/apply_project?
 * Method: post
 * **需要Team模型查找对应的project，并在Project模型中添加该队伍的报名申请**
 * postdata:
 ```
 {
-projectId: id,
-content: String
+projectId: id
 }
 ```
 
 ## acceptTeam
 * 接受队伍的报名申请（项目第三方权限）
-* URL: /api/projects/:id/acceptApplication?teamId=XXX
+* URL: /api/projects/:id/accept_application?teamId=XXX
 * Method: get
 * **需要Project模型根据teamId在申请列表查找出对应的申请，然后在对应的Team模型状态变更为已报名**
 
@@ -184,7 +176,7 @@ content: String
 
 ## getProjects
 * 获取所有项目信息列表
-* URL: /api/projects
+* URL: /api/projects/
 * Method: get
 * **需要Project模型的getAll接口实现**
 
