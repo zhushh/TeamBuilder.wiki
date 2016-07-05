@@ -38,7 +38,6 @@
 * 需要的数据接口
     * [获取队伍信息](#getteam)
     * [加入队伍](#jointeamapply)
-    * [队伍项目报名(队长权限)](#teamregist)
     * [接受入队申请(队长权限)](#jointeamaccept)
     * [评论队员（队员权限)](#createcomment)
 * 页面: /team/team_detail.html
@@ -51,7 +50,7 @@
 * 页面: /project/project_detail.html
 
 
-## 项目队伍创建
+## 项目队伍创建（队伍创建时会与项目绑定，相当于默认报名，第三方会根据队伍状态是否达到条件决定是否接受参赛）
 * URL: /project/createTeam/:id
 * Method: get
 * 需要的数据接口
@@ -129,8 +128,9 @@
 ## joinTeamApply
 * 申请加入某队伍（通过id)
 * URL: /api/teams/:id/join_apply
-* Method: put
+* Method: patch, post
 * **需要Team模型的添加入队申请的接口**
+* postdata: 无(申请用户从session中获得)
 
 ## joinTeamAccept
 * 接受某用户的加入队伍申请(通过id,队长限定)
@@ -150,20 +150,8 @@
 * Method: post
 * **需要Team模型的create接口（创建的队伍在项目未报名状态)**
 
-## teamRegist
-* 队伍提交项目报名申请
-* URL: /api/teams/:id/apply_project?
-* Method: post
-* **需要Team模型查找对应的project，并在Project模型中添加该队伍的报名申请**
-* postdata:
-```
-{
-    projectId: id
-}
-```
-
 ## acceptTeam
-* 接受队伍的报名申请（项目第三方权限）
+* 接受队伍的报名（项目第三方权限）
 * URL: /api/projects/:id/accept_application?teamId=XXX
 * Method: get
 * **需要Project模型根据teamId在申请列表查找出对应的申请，然后在对应的Team模型状态变更为已报名**
