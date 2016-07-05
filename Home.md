@@ -1,4 +1,4 @@
-# API v1.1
+# API v1.2
 
 This is the api demonstration of team builder's model. 
 
@@ -45,25 +45,31 @@ Take User list as example.
     "previous": null,
     "results": [
         {
-            "url": "http://localhost:8000/api/users/2/",
-            "username": "user002",
-            "email": "",
-            "is_staff": false,
-            "profile": "http://localhost:8000/api/profiles/2/",
-            "project_published": [
-                2
-            ]
-        },
-        {
-            "url": "http://localhost:8000/api/users/1/",
+            "url": "http://localhost:8000/api/users/3/",
             "username": "peter",
             "email": "sptzxbbb@gmail.com",
             "is_staff": true,
             "profile": "http://localhost:8000/api/profiles/1/",
             "project_published": [
-                1
-            ]
-        }
+                "http://localhost:8000/api/projects/1/"
+            ],
+            "team_candidate": [],
+            "team_member": [],
+            "comment_made": null
+        },
+        {
+            "url": "http://localhost:8000/api/users/1/",
+            "username": "test001",
+            "email": "test001@gmail.com",
+            "is_staff": false,
+            "profile": "http://localhost:8000/api/profiles/2/",
+            "project_published": [],
+            "team_candidate": [],
+            "team_member": [
+                "http://localhost:8000/api/teams/8/"
+            ],
+            "comment_made": null
+        },    
     ]
 }
 ```
@@ -76,18 +82,19 @@ http://localhost:8000/api/models/pk
 
 ## User
  
-The value of project_published is a list of primary keys.
-
 ```json
 {
     "url": "http://localhost:8000/api/users/1/",
-    "username": "peter",
-    "email": "sptzxbbb@gmail.com",
-    "is_staff": true,
-    "profile": "http://localhost:8000/api/profiles/1/",
-    "project_published": [
-        1
-    ]
+    "username": "test001",
+    "email": "test001@gmail.com",
+    "is_staff": false,
+    "profile": "http://localhost:8000/api/profiles/2/",
+    "project_published": [],
+    "team_candidate": [],
+    "team_member": [
+        "http://localhost:8000/api/teams/8/"
+    ],
+    "comment_made": "http://localhost:8000/api/comments/1/"
 }
 ```
 
@@ -96,23 +103,22 @@ The value of project_published is a list of primary keys.
 ```json
 {
     "url": "http://localhost:8000/api/profiles/1/",
+    "owner": "http://localhost:8000/api/users/3/",
     "realname": "张三",
     "phone": "18800000000",
     "school": "Sun Yat-Sen University",
     "department": "School of Data and Computer Science",
     "major": "Software Engineering",
     "grade": "2013",
-    "description": "This is a description",
+    "description": "This is a descriptionf",
     "role": "common",
     "tags": [
         "tag1",
         "tag2",
         "tag3"
     ],
-    "owner": "http://localhost:8000/api/users/1/",
-    "commentList": [
-        "http://localhost:8000/api/comments/1/",
-        "http://localhost:8000/api/comments/2/"
+    "comment_received": [
+        "http://localhost:8000/api/comments/1/"
     ]
 }
 ```
@@ -121,9 +127,9 @@ The value of project_published is a list of primary keys.
 
 ```json
 {
-    "url": "http://localhost:8000/api/projects/2/",
-    "owner": "user002",
-    "title": "Demo Project 2",
+    "url": "http://localhost:8000/api/projects/1/",
+    "title": "Demo Project 1",
+    "owner": "peter",
     "description": "Enter your description here",
     "school": [
         "Sun Yat-sen University",
@@ -137,9 +143,11 @@ The value of project_published is a list of primary keys.
         "Software Engineering",
         "Computer Science and Technology"
     ],
-    "deadline": "2016-05-30T17:51:46Z",
     "min_num": 3,
-    "max_num": 10
+    "max_num": 10,
+    "team_enrolled": [
+        "http://localhost:8000/api/teams/8/"
+    ]
 }
 ```
 
@@ -148,8 +156,8 @@ The value of project_published is a list of primary keys.
 
 ```json
 {
-    "url": "http://localhost:8000/api/teams/1/",
-    "name": "Demo Team 1",
+    "url": "http://localhost:8000/api/teams/8/",
+    "name": "Demo Team1",
     "tags": [
         "tag1",
         "tag2",
@@ -160,8 +168,12 @@ The value of project_published is a list of primary keys.
     "is_special": false,
     "owner": "http://localhost:8000/api/users/1/",
     "project": "http://localhost:8000/api/projects/1/",
-    "memberList": [
+    "member_list": [
         "http://localhost:8000/api/users/1/"
+    ],
+    "candidate_list": [
+        "http://localhost:8000/api/users/2/",
+        "http://localhost:8000/api/users/5/"
     ]
 }
 ```
@@ -172,7 +184,8 @@ The value of project_published is a list of primary keys.
 {
     "url": "http://localhost:8000/api/comments/1/",
     "content": "Enter your comment here",
-    "time": "2016-05-30T17:36:54Z",
-    "owner": "http://localhost:8000/api/users/1/"
+    "time": "2016-07-05T15:19:18Z",
+    "owner": "http://localhost:8000/api/profiles/1/",
+    "commentator": "http://localhost:8000/api/users/1/"
 }
 ```
