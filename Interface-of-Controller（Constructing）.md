@@ -7,21 +7,21 @@
 * Method: get
 * 需要的数据接口
     * [获取项目列表](#getprojects)
-* 页面：/layout/base.html
+* 页面：/teamBuilder/index.html
 
 ## 注册
 * URL: /register
 * Method: get
 * 需要的数据接口
      * [注册](#regist)
-* 页面： /accounts/register.html
+* 页面： /teamBuilder/accounts/register.html
 
 ## 登录
 * URL: /login
 * Method: get
 * 需要的数据接口
      * [登录](#login)
-* 页面：/accounts/login.html
+* 页面：/teamBuilder/accounts/login.html
 
 ## 个人中心
 * URL: /user/:id
@@ -30,7 +30,7 @@
     * [获取用户](#getuser)
     * [获取用户详细信息](#getprofile)
     * [获取用户评价](#getusercomment)
-* 页面: /accounts/profile.html
+* 页面: /teamBuilder/accounts/profile.html
 
 ## 队伍信息
 * URL: /team/:id
@@ -40,14 +40,14 @@
     * [加入队伍](#jointeamapply)
     * [接受入队申请(队长权限)](#jointeamaccept)
     * [评论队员（队员权限)](#createcomment)
-* 页面: /team/team_detail.html
+* 页面: /teamBuilder/team/team_detail.html
 
 ## 项目信息
 * URL： /project/:id
 * Method: get
 * 需要的数据接口
     * [获取项目信息](#getoneproject)
-* 页面: /project/project_detail.html
+* 页面: /teamBuilder/project/project_detail.html
 
 
 ## 项目队伍创建（队伍创建时会与项目绑定，相当于默认报名，第三方会根据队伍状态是否达到条件决定是否接受参赛）
@@ -55,14 +55,14 @@
 * Method: get
 * 需要的数据接口
     * [创建队伍](#createteam)
-* 页面: /team/create_team.html
+* 页面: /teamBuilder/team/create_team.html
 
 ## 项目创建(第三方权限)
 * URL: /project/create
 * Method: get
 * 需要的数据接口
     * [创建项目](#createproject)
-* 页面: /team/create_project.html
+* 页面: /teamBuilder/team/create_project.html
 
 ## 项目管理(第三方权限)
 * URL /project/manage/:id
@@ -70,7 +70,7 @@
 * 需要的数据接口
     * [获取项目信息](#getoneproject)
     * [接受报名申请](#acceptteam)
-* 页面: /project/manage_project.html
+* 页面: /teamBuilder/project/manage_project.html
 
 # 2.数据操作
 
