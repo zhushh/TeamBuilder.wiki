@@ -124,6 +124,14 @@ http://localhost:8000/api/models/pk
 ```
 
 ## Project
+To filter on title, add _?search=text_ after api. Filtering is case insensitive.
+
+For example
+
+```
+https://sysu-team-builder.herokuapp.com/api/projects/?search=demo
+```
+
 
 ```json
 {
