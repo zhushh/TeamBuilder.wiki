@@ -28,3 +28,25 @@ python manage.py runserver port
 其中port为端口号，不加默认为8000
 
 7.浏览器输入http://localhost:port/teambuilder/进入首页
+
+8.执行下面命令添加boostrap3前端框架：
+```
+pip install django-bootstrap3
+```
+如果mysite/mysite/settings.py里的INSTALLED_APPS没有看到'bootstrap3',那么在最后后面添加一下就可以，添加后如下：
+```
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'django.contrib.postgres',
+    'rest_framework',
+    'rest_framework_swagger',
+    'teamBuilder.apps.TeambuilderConfig',
+
+    'bootstrap3',
+]
+```
