@@ -50,3 +50,4 @@ INSTALLED_APPS = [
     'bootstrap3',
 ]
 ```
+具体教程：[bootstrap3 for Django](http://django-bootstrap3.readthedocs.io/en/latest/installation.html)
