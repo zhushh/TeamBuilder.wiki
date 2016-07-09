@@ -27,4 +27,4 @@ python manage.py runserver port
 ```
 其中port为端口号，不加默认为8000
 
-7.浏览器输入localhost:port/teamBuilder进入首页
+7.浏览器输入http://localhost:8080/teambuilder/进入首页
