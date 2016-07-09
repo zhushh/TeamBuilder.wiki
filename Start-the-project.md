@@ -14,7 +14,8 @@ pip3 install -r requirements.txt
 
 4.在mysite文件夹位置输入以下命令，会在对应的数据库中建表:
 ```
-python manage.py migrate auth
+python manage.py makemigrations teamBuilder
+python manage.py sqlmigrate teamBuilder 0001
 python manage.py migrate
 ```
 5.输入以下命令，创建超级用户，设定用户名密码:
