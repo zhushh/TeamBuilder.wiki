@@ -1,4 +1,4 @@
-# API v1.2
+# API v1.3
 
 This is the api demonstration of team builder's model. 
 
@@ -25,7 +25,7 @@ The following api return the list of corresponding model instances where `post` 
 I plan to add some extra parameters to `get` method to filter unwanted instances in the next api version.
 
 - http://localhost:8000/api/users/
-- http://localhost:8000/api/profiles/
+- http://localhost:8000/api/userprofiles/
 - http://localhost:8000/api/projects/
 - http://localhost:8000/api/teams/
 - http://localhost:8000/api/comments/
@@ -40,36 +40,40 @@ Take User list as example.
 
 ```json
 {
-    "count": 2,
-    "next": null,
+    "count": 12,
+    "next": "http://localhost:8000/api/users/?page=2",
     "previous": null,
     "results": [
         {
-            "url": "http://localhost:8000/api/users/3/",
-            "username": "peter",
-            "email": "sptzxbbb@gmail.com",
-            "is_staff": true,
-            "profile": "http://localhost:8000/api/profiles/1/",
-            "project_published": [
-                "http://localhost:8000/api/projects/1/"
-            ],
-            "team_candidate": [],
-            "team_member": [],
-            "comment_made": null
+            "url": "http://localhost:8000/api/users/4/",
+            "username": "test002@gmail.com",
+            "email": "test002@gmail.com",
+            "user_profile": null
         },
         {
-            "url": "http://localhost:8000/api/users/1/",
-            "username": "test001",
-            "email": "test001@gmail.com",
-            "is_staff": false,
-            "profile": "http://localhost:8000/api/profiles/2/",
-            "project_published": [],
-            "team_candidate": [],
-            "team_member": [
-                "http://localhost:8000/api/teams/8/"
-            ],
-            "comment_made": null
-        },    
+            "url": "http://localhost:8000/api/users/5/",
+            "username": "test003",
+            "email": "test003@gmail.com",
+            "user_profile": null
+        },
+        {
+            "url": "http://localhost:8000/api/users/6/",
+            "username": "test004",
+            "email": "test004@gmail.com",
+            "user_profile": "http://localhost:8000/api/userprofiles/2/"
+        },
+        {
+            "url": "http://localhost:8000/api/users/9/",
+            "username": "test008",
+            "email": "test008@gmail.com",
+            "user_profile": "http://localhost:8000/api/userprofiles/5/"
+        },
+        {
+            "url": "http://localhost:8000/api/users/10/",
+            "username": "test009",
+            "email": "test009@gmail.com",
+            "user_profile": "http://localhost:8000/api/userprofiles/6/"
+        }
     ]
 }
 ```
@@ -82,43 +86,45 @@ http://localhost:8000/api/models/pk
 
 ## User
  
+*user_profile* is read only.
+
 ```json
 {
-    "url": "http://localhost:8000/api/users/1/",
-    "username": "test001",
-    "email": "test001@gmail.com",
-    "is_staff": false,
-    "profile": "http://localhost:8000/api/profiles/2/",
-    "project_published": [],
-    "team_candidate": [],
-    "team_member": [
-        "http://localhost:8000/api/teams/8/"
-    ],
-    "comment_made": "http://localhost:8000/api/comments/1/"
+    "url": "http://localhost:8000/api/users/10/",
+    "username": "test009",
+    "email": "test009@gmail.com",
+    "user_profile": "http://localhost:8000/api/userprofiles/6/"
 }
 ```
 
-## Profile
+## UserProfile
+
+*project_published*, *team_captain*, *team_member*, *team_candidate*, *comment_receive*, *comment_made* are read_only.
 
 ```json
 {
-    "url": "http://localhost:8000/api/profiles/1/",
-    "owner": "http://localhost:8000/api/users/3/",
+    "url": "http://localhost:8000/api/userprofiles/2/",
+    "owner": "http://localhost:8000/api/users/6/",
     "realname": "张三",
     "phone": "18800000000",
     "school": "Sun Yat-Sen University",
     "department": "School of Data and Computer Science",
     "major": "Software Engineering",
     "grade": "2013",
-    "description": "This is a descriptionf",
+    "description": "This is a description",
     "role": "common",
     "tags": [
         "tag1",
         "tag2",
         "tag3"
     ],
-    "comment_received": [
-        "http://localhost:8000/api/comments/1/"
+    "project_published": [],
+    "team_captain": null,
+    "team_member": [],
+    "team_candidate": [],
+    "comment_received": [],
+    "comment_made": [
+        "http://localhost:8000/api/comments/4/"
     ]
 }
 ```
@@ -132,29 +138,27 @@ For example
 https://sysu-team-builder.herokuapp.com/api/projects/?search=demo
 ```
 
+*team_enrolled* is read only.
 
 ```json
 {
-    "url": "http://localhost:8000/api/projects/1/",
-    "title": "Demo Project 1",
-    "owner": "peter",
-    "description": "Enter your description here",
+    "url": "http://localhost:8000/api/projects/4/",
+    "title": "SYSU",
+    "owner": "http://localhost:8000/api/userprofiles/7/",
+    "description": "Foo",
     "school": [
-        "Sun Yat-sen University",
-        "South China University of Technology"
+        "['a']"
     ],
     "department": [
-        "School of Data and Computer Science",
-        "School of Engineering"
+        "['b']"
     ],
     "major": [
-        "Software Engineering",
-        "Computer Science and Technology"
+        "['c']"
     ],
-    "min_num": 3,
-    "max_num": 10,
+    "min_num": 2,
+    "max_num": 6,
     "team_enrolled": [
-        "http://localhost:8000/api/teams/8/"
+        "http://localhost:8000/api/teams/3/"
     ]
 }
 ```
@@ -164,25 +168,20 @@ https://sysu-team-builder.herokuapp.com/api/projects/?search=demo
 
 ```json
 {
-    "url": "http://localhost:8000/api/teams/8/",
-    "name": "Demo Team1",
+    "url": "http://localhost:8000/api/teams/3/",
+    "owner": "http://localhost:8000/api/userprofiles/7/",
+    "project": "http://localhost:8000/api/projects/4/",
+    "name": "K",
     "tags": [
-        "tag1",
-        "tag2",
-        "tag3"
+        "['a']"
     ],
-    "description": "Enter your description here",
+    "description": "Foo",
     "is_confirmed": false,
     "is_special": false,
-    "owner": "http://localhost:8000/api/users/1/",
-    "project": "http://localhost:8000/api/projects/1/",
     "member_list": [
-        "http://localhost:8000/api/users/1/"
+        "http://localhost:8000/api/userprofiles/7/"
     ],
-    "candidate_list": [
-        "http://localhost:8000/api/users/2/",
-        "http://localhost:8000/api/users/5/"
-    ]
+    "candidate_list": []
 }
 ```
 
@@ -190,10 +189,10 @@ https://sysu-team-builder.herokuapp.com/api/projects/?search=demo
 
 ```json
 {
-    "url": "http://localhost:8000/api/comments/1/",
-    "content": "Enter your comment here",
-    "time": "2016-07-05T15:19:18Z",
-    "owner": "http://localhost:8000/api/profiles/1/",
-    "commentator": "http://localhost:8000/api/users/1/"
+    "url": "http://localhost:8000/api/comments/4/",
+    "content": "Test description",
+    "time": "1994-11-11T01:01:03Z",
+    "owner": "http://localhost:8000/api/userprofiles/7/",
+    "commentator": "http://localhost:8000/api/userprofiles/2/"
 }
 ```
