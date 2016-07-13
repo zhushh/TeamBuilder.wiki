@@ -28,7 +28,7 @@ I plan to add some extra parameters to `get` method to filter unwanted instances
 - http://localhost:8000/api/userprofiles/
 - http://localhost:8000/api/projects/
 - http://localhost:8000/api/teams/
-- http://localhost:8000/api/comments/
+- http://localhost:8000/api/messages/
 
 Take User list as example.
 
@@ -103,11 +103,11 @@ http://localhost:8000/api/models/pk
 
 ```json
 {
-    "url": "http://localhost:8000/api/userprofiles/2/",
-    "owner": "http://localhost:8000/api/users/6/",
+    "url": "http://localhost:8000/api/userprofiles/11/",
+    "owner": "http://localhost:8000/api/users/14/",
     "realname": "张三",
     "phone": "18800000000",
-    "school": "Sun Yat-Sen University",
+    "school": "Sun Yat-sen University",
     "department": "School of Data and Computer Science",
     "major": "Software Engineering",
     "grade": "2013",
@@ -119,12 +119,13 @@ http://localhost:8000/api/models/pk
         "tag3"
     ],
     "project_published": [],
-    "team_captain": null,
+    "team_captain": [],
     "team_member": [],
     "team_candidate": [],
-    "comment_received": [],
-    "comment_made": [
-        "http://localhost:8000/api/comments/4/"
+    "msg_received": [],
+    "msg_sent": [
+        "http://localhost:8000/api/messages/2/",
+        "http://localhost:8000/api/messages/3/"
     ]
 }
 ```
@@ -185,14 +186,15 @@ https://sysu-team-builder.herokuapp.com/api/projects/?search=demo
 }
 ```
 
-## Comment
+## Message
 
 ```json
 {
-    "url": "http://localhost:8000/api/comments/4/",
-    "content": "Test description",
-    "time": "1994-11-11T01:01:03Z",
+    "url": "http://localhost:8000/api/messages/2/",
+    "msg_type": "APPLY",
+    "content": "test",
+    "post_time": "2000-11-11T01:01:00Z",
     "owner": "http://localhost:8000/api/userprofiles/7/",
-    "commentator": "http://localhost:8000/api/userprofiles/2/"
+    "sender": "http://localhost:8000/api/userprofiles/11/"
 }
 ```
