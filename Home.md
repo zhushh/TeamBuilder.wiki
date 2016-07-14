@@ -24,7 +24,7 @@ Because we decide to use login api, so we have to manage token manually.
 
 POST following api with json field username and password as body to retrieve a token which should be added to all requests as header like 'Authorization: Token your_token_value'.
 ```
-localhost:8000/api/token-auth/ 
+localhost:8000/api-token-auth/ 
 ```
 
 For example:
