@@ -1,4 +1,4 @@
-# API v1.3
+# API v1.4
 
 This is the api demonstration of team builder's model. 
 
@@ -17,7 +17,65 @@ All api is **read only** for any **unauthenticated users**.
 Currently, only the **authenticated owner** of model instance can edit it. Otherwise, it's **read only**.
 
 And only those whose role is `special` can create `project` as we've discussed in meeting 01.
-    
+
+## Login
+
+Because we decide to use login api, so we have to manage token manually.
+
+POST following api with json field username and password as body to retrieve a token which should be added to all requests as header like 'Authorization: Token your_token_value'.
+```
+localhost:8000/api/token-auth/ 
+```
+
+For example:
+
+Request A:
+```
+http POST 127.0.0.1:8000/api-token-auth/ username='test009' password='zxczxczxc'
+```
+
+Response A:
+```json
+{
+    "token": "c74f49b4bb409fbd7dbd97dee5caeb4794c86d13"
+}
+```
+
+Request B:
+```
+http PUT 127.0.0.1:8000/api/users/21/ 'Authorization: Token c74f49b4bb409fbd7dbd97dee5caeb4794c86d13' username='test009' password='zxczxczxc' email='test0090@gmail.com'
+```
+
+Response B:
+```json
+{
+    "email": "test0090@gmail.com", 
+    "url": "http://127.0.0.1:8000/api/users/21/", 
+    "user_profile": "http://127.0.0.1:8000/api/userprofiles/18/", 
+    "username": "test009"
+}
+```
+
+
+## Current user
+
+To get the current user, GET
+
+```
+localhost:8000/api/users/current/
+```
+
+The response expected is
+
+```json
+{
+    "email": "test009@gmail.com", 
+    "url": "http://127.0.0.1:8000/api/users/21/", 
+    "user_profile": "http://127.0.0.1:8000/api/userprofiles/18/", 
+    "username": "test009"
+}
+```
+
 ## List
 
 The following api return the list of corresponding model instances where `post` method can create a new instance.
