@@ -1,43 +1,59 @@
-```
 .
-├── doc  : Everything about documentation, source code, doc, image included.
+├── doc
 │   ├── files
-│   │   └── TeamBuilder.uxf
-│   └── img
-│       ├── DataModel.png
-│       ├── logo.png
-│       └── swagger_docs.png
+│   │   ├── TeamBuilder.uxf
+│   │   ├── 组队系统用户操作手册.doc
+│   │   ├── 组队系统设计文档.doc
+│   │   └── 组队系统需求规格说明书.doc
+│   ├── img
+│   │   ├── DataModel.png
+│   │   ├── logo.png
+│   │   ├── swagger_docs.png
+│   │   └── Thumbs.db
+│   └── prototype design
+│       └── prototype-design.mp
 ├── LICENSE
-├── mysite  : Source Code
-│   ├── manage.py : Command script
-│   ├── mysite  :Web Site of project
+├── mysite
+│   ├── manage.py
+│   ├── mysite
 │   │   ├── forms.py
 │   │   ├── __init__.py
 │   │   ├── __pycache__
-│   │   ├── serializers.py
 │   │   ├── settings.py
+│   │   ├── static
 │   │   ├── urls.py
-│   │   ├── views.py
 │   │   └── wsgi.py
-│   ├── static  : Static files about web site
-│   ├── teamBuilder : Web app, TeamBuilder
+│   ├── Procfile
+│   ├── requirements.txt
+│   ├── runtime.txt
+│   ├── teamBuilder
 │   │   ├── admin.py
 │   │   ├── apps.py
 │   │   ├── forms.py
 │   │   ├── __init__.py
-│   │   ├── migrations
 │   │   ├── models.py
 │   │   ├── permissions.py
 │   │   ├── __pycache__
-│   │   ├── static  :Static files about web app
-│   │   ├── templates  :Templates about web app
+│   │   ├── serializers.py
+│   │   ├── static
+│   │   ├── templates
 │   │   ├── tests.py
 │   │   ├── urls.py
 │   │   └── views.py
-│   └── templates  : Templates about web site
+│   ├── templates
+│   │   ├── footer.html
+│   │   ├── header.html
+│   │   └── index.html
+│   ├── tests
+│   │   ├── api_test.py
+│   │   ├── __init__.py
+│   │   └── test.py
+│   └── venv
+│       ├── bin
+│       ├── include
+│       ├── lib
+│       └── pip-selfcheck.json
 ├── README.md
-├── requirements.txt  :Python dependency
-├── setup.py
-├── tests  : Test repository, to be implemented
-    └── __init__.py
-```
+└── setup.py
+
+18 directories, 38 files
